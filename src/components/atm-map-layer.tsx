@@ -105,11 +105,15 @@ export function ATMMapLayer({ features, selectedATM, onSelect }: ATMMapLayerProp
   }, [isLoaded, map, updateViewport])
 
   // Handle point click on the cluster layer (low zoom) -> select ATM
+  // MapLibre serializes array properties (like `type`) to strings in queryRenderedFeatures,
+  // so we look up the original feature by ID to get proper typed properties.
   const handlePointClick = useCallback(
     (feature: GeoJSON.Feature<GeoJSON.Point, ATMProperties>) => {
-      onSelect(feature as ATMFeature)
+      const id = feature.properties?.id
+      const original = id ? features.find((f) => f.properties.id === id) : undefined
+      onSelect(original ?? feature as ATMFeature)
     },
-    [onSelect],
+    [onSelect, features],
   )
 
   const useClusterLayer = zoom < CLUSTER_ZOOM_THRESHOLD
