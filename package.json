@@ -7,21 +7,34 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "seed:agricola": "tsx scripts/banco-agricola.seeder.ts",
+    "seed:bac": "tsx scripts/bac.seeder.ts",
+    "seed:cuscatlan": "tsx scripts/banco-cuscatlan.seeder.ts",
+    "seed:davivienda": "tsx scripts/davivienda.seeder.ts",
+    "seed:osm": "tsx scripts/osm.seeder.ts",
+    "seed:azul": "tsx scripts/banco-azul.seeder.ts",
+    "seed:promerica": "tsx scripts/banco-promerica.seeder.ts",
+    "seed:merge": "tsx scripts/merge.ts",
+    "seed:validate": "tsx scripts/validate.ts",
+    "seed": "pnpm seed:agricola && pnpm seed:bac && pnpm seed:cuscatlan && pnpm seed:davivienda && pnpm seed:osm && pnpm seed:azul && pnpm seed:promerica && pnpm seed:merge && pnpm seed:validate"
   },
   "dependencies": {
     "@base-ui/react": "^1.4.0",
     "@fontsource-variable/geist": "^5.2.8",
     "@tailwindcss/vite": "^4.2.2",
+    "@tanstack/react-virtual": "^3.13.23",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.8.0",
+    "maplibre-gl": "^5.23.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "shadcn": "^4.2.0",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.2",
-    "tw-animate-css": "^1.4.0"
+    "tw-animate-css": "^1.4.0",
+    "vaul": "^1.1.2"
   },
   "devDependencies": {
     "@babel/core": "^7.29.0",
@@ -33,12 +46,15 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "babel-plugin-react-compiler": "^1.0.0",
+    "cheerio": "^1.2.0",
     "eslint": "^9.39.4",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.4.0",
+    "tsx": "^4.21.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.0",
-    "vite": "^8.0.4"
+    "vite": "^8.0.4",
+    "vite-plugin-pwa": "^1.2.0"
   }
 }
