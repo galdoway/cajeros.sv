@@ -1,0 +1,45 @@
+# Cajeros El Salvador
+
+> Mapa open source de cajeros automaticos en El Salvador. Encuentra el cajero mas cercano de cualquier banco.
+
+La app muestra 1,175+ cajeros de Bancoagricola, BAC Credomatic, Banco Cuscatlan, Davivienda, Banco Azul, Chivo y otros bancos en El Salvador. Los datos se actualizan automaticamente cada 21 dias desde las APIs publicas de los bancos y OpenStreetMap.
+
+## Stack
+
+- React 19, Vite, TypeScript
+- MapLibre GL (mapcn) con CARTO Dark Matter tiles
+- shadcn/ui con Base UI primitives
+- Tailwind CSS v4
+- TanStack Virtual para listas virtualizadas
+- PWA con vite-plugin-pwa (instalable, funciona offline)
+- GeoJSON estatico como base de datos (GitHub es la DB)
+
+## Datos
+
+Los cajeros se obtienen de 7 fuentes:
+- Bancoagricola: API REST publica (463 cajeros)
+- BAC Credomatic: GraphQL publico (802 cajeros)
+- Banco Cuscatlan: datos embebidos en Angular bundle (466 cajeros)
+- Davivienda: HTML estatico con Google Maps URLs (28 cajeros)
+- Banco Azul: HTML estatico con coords en Google Maps links (96 cajeros)
+- Banco Promerica: HTML + geocoding Nominatim (21 cajeros)
+- OpenStreetMap: Overpass API (183 nodos, 151 despues de limpiar)
+
+Despues de deduplicacion por proximidad (<50m): 1,175 cajeros unicos.
+
+## Funcionalidades
+
+- Mapa fullscreen dark con marcadores por banco (color-coded)
+- Lista de cajeros ordenada por distancia (TanStack Virtual)
+- Filtros por banco (single-select, fly al mas cercano)
+- Geolocalizacion automatica al abrir
+- Boton "Cajero mas cercano"
+- Estado abierto/cerrado en tiempo real (parser de horarios)
+- Distancia a cada cajero desde tu ubicacion
+- Drawer con detalle: servicios, horario, navegacion (Google Maps, Waze, Apple Maps)
+- Layout responsive: desktop (sidebar + mapa), mobile (60/40 split)
+- PWA instalable con cache offline
+
+## Documentacion completa
+
+Para el codigo fuente completo y documentacion tecnica, ver: /llms-full.txt
