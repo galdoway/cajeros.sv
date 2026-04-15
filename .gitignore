@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Seed intermediate output
+scripts/.output/
+
+# Other tools
+.env
+.env.production
+.playwright-mcp
