@@ -1,75 +1,102 @@
-# React + TypeScript + Vite
+# cajeros.com.sv
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Open source map of every ATM in El Salvador. Find the nearest one.
 
-Currently, two official plugins are available:
+[Leer en Espanol](README.es.md)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Why
 
-## React Compiler
+Finding ATMs in El Salvador is frustrating. Google Maps is outdated, bank apps only show their own ATMs, and existing projects are proprietary. Public infrastructure data should be open.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+This project is:
+- **Open source** from day one
+- **Collaborative** — anyone can add or fix ATM data
+- **Zero cost** — no databases, no servers, no API keys
+- **Standards-based** — GeoJSON (RFC 7946)
 
-Note: This will impact Vite dev & build performances.
+## How it works
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+User opens the app
+  -> Downloads cached GeoJSON (or uses local cache)
+  -> Sees ATMs on the map with filters
+  -> Taps a bank chip -> flies to the nearest ATM of that bank
+  -> Gets directions via Google Maps, Waze, or Apple Maps
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+There is no backend. No database. GitHub IS the database.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Data
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1,175+ ATMs from 7 sources, updated every 21 days:
+
+| Source | Method | ATMs |
+|--------|--------|:----:|
+| Bancoagricola | REST API | 463 |
+| BAC Credomatic | GraphQL | 802 |
+| Banco Cuscatlan | Angular bundle extraction | 466 |
+| Davivienda | Static HTML + Google Maps URLs | 28 |
+| Banco Azul | Static HTML scraping | 96 |
+| Banco Promerica | HTML + Nominatim geocoding | 21 |
+| OpenStreetMap | Overpass API | 151 |
+
+After deduplication by proximity (<50m): **1,175 unique ATMs**.
+
+## Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React 19, Vite, TypeScript |
+| Map | MapLibre GL (mapcn), CARTO Dark Matter tiles |
+| UI | shadcn/ui (Base UI), Tailwind CSS v4 |
+| Data | Static GeoJSON |
+| List | TanStack Virtual |
+| PWA | vite-plugin-pwa |
+| Hosting | GitHub Pages / Cloudflare Pages |
+
+## Getting started
+
+```bash
+pnpm install
+pnpm dev
 ```
+
+### Seed ATM data
+
+```bash
+pnpm seed            # all seeders + merge + validate
+pnpm seed:agricola   # Bancoagricola
+pnpm seed:bac        # BAC Credomatic
+pnpm seed:cuscatlan  # Banco Cuscatlan
+pnpm seed:davivienda # Davivienda
+pnpm seed:azul       # Banco Azul
+pnpm seed:osm        # OpenStreetMap
+pnpm seed:promerica  # Banco Promerica
+pnpm seed:merge      # merge + deduplicate
+pnpm seed:validate   # validate GeoJSON
+```
+
+### Build
+
+```bash
+pnpm build
+pnpm preview
+```
+
+## Contributing
+
+See [docs/contributing.md](docs/contributing.md) for details.
+
+**No technical knowledge needed** — open an [Issue](../../issues/new/choose) to add an ATM or report a problem.
+
+**Developers** — fork, edit `public/data/atms.geojson` or add a seeder in `scripts/`, open a PR.
+
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [Data sources](docs/data-sources.md)
+- [Contributing](docs/contributing.md)
+
+## License
+
+MIT
