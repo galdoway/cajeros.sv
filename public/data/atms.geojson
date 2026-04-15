@@ -1,0 +1,705 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2137471, 13.7159412] },
+      "properties": {
+        "id": "atm-001",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola San Luis",
+        "address": "San Luis, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2137491, 13.7163816] },
+      "properties": {
+        "id": "atm-002",
+        "bank": "BAC Credomatic",
+        "name": "BAC San Luis",
+        "address": "San Luis, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2254230, 13.6778929] },
+      "properties": {
+        "id": "atm-003",
+        "bank": "Bancoagrícola",
+        "name": "ATM Bancoagrícola",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "24h",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2296743, 13.7024926] },
+      "properties": {
+        "id": "atm-004",
+        "bank": "BAC Credomatic",
+        "name": "BAC Credomatic",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2294673, 13.7025993] },
+      "properties": {
+        "id": "atm-005",
+        "bank": "Davivienda",
+        "name": "Davivienda",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1859991, 13.7113623] },
+      "properties": {
+        "id": "atm-006",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola Plaza León",
+        "address": "10a Avenida Norte, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00 | S 9:00-12:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2430174, 13.6750846] },
+      "properties": {
+        "id": "atm-007",
+        "bank": "Bancoagrícola",
+        "name": "ATM Bancoagrícola",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "24h",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2013251, 13.7047284] },
+      "properties": {
+        "id": "atm-008",
+        "bank": "Bancoagrícola",
+        "name": "ATM Bancoagrícola",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "24h",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2549129, 13.6705127] },
+      "properties": {
+        "id": "atm-009",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán Santa Elena",
+        "address": "Boulevard Santa Elena, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2766030, 13.6785236] },
+      "properties": {
+        "id": "atm-010",
+        "bank": "Bancoagrícola",
+        "name": "ATM Bancoagrícola",
+        "address": "San Salvador",
+        "department": "La Libertad",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2289934, 13.6951543] },
+      "properties": {
+        "id": "atm-011",
+        "bank": "BAC Credomatic",
+        "name": "BAC",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1696017, 13.7195982] },
+      "properties": {
+        "id": "atm-012",
+        "bank": "Davivienda",
+        "name": "Davivienda",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1882338, 13.6998039] },
+      "properties": {
+        "id": "atm-013",
+        "bank": "Davivienda",
+        "name": "Davivienda",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2481022, 13.6800348] },
+      "properties": {
+        "id": "atm-014",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán Multiplaza",
+        "address": "Multiplaza, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2978079, 13.6773847] },
+      "properties": {
+        "id": "atm-015",
+        "bank": "Banco Cuscatlán",
+        "name": "ATM Banco Cuscatlán",
+        "address": "16 Avenida Norte, Santa Tecla",
+        "department": "La Libertad",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2981656, 13.6776313] },
+      "properties": {
+        "id": "atm-016",
+        "bank": "Banco Promérica",
+        "name": "Banco Promérica Santa Tecla",
+        "address": "Santa Tecla",
+        "department": "La Libertad",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "L-V 9:00-16:00",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2416072, 13.7080558] },
+      "properties": {
+        "id": "atm-017",
+        "bank": "BAC Credomatic",
+        "name": "BAC Credomatic",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2412142, 13.7087312] },
+      "properties": {
+        "id": "atm-018",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2350493, 13.7020457] },
+      "properties": {
+        "id": "atm-019",
+        "bank": "Chivo",
+        "name": "Chivo ATM",
+        "address": "C.C. Paseo San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit", "crypto"],
+        "network": "Bitcoin",
+        "schedule": "L-D 10:00-20:00",
+        "accessible": true,
+        "active": true,
+        "notes": "ATM Bitcoin, acepta USD y BTC",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2174257, 13.7351129] },
+      "properties": {
+        "id": "atm-020",
+        "bank": "Athena Bitcoin",
+        "name": "Athena ATM - PUMA La Gloria",
+        "address": "PUMA La Gloria, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit", "crypto"],
+        "network": "Bitcoin",
+        "schedule": "24h",
+        "accessible": false,
+        "active": true,
+        "notes": "ATM Bitcoin Athena, dentro de gasolinera PUMA",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1918948, 13.6843964] },
+      "properties": {
+        "id": "atm-021",
+        "bank": "Davivienda",
+        "name": "Davivienda",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1840730, 13.6623927] },
+      "properties": {
+        "id": "atm-022",
+        "bank": "BAC Credomatic",
+        "name": "BAC Credomatic San Marcos",
+        "address": "Calle a San Marcos, San Marcos",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1524968, 13.6998677] },
+      "properties": {
+        "id": "atm-023",
+        "bank": "BAC Credomatic",
+        "name": "BAC Credomatic Soyapango",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1517003, 13.7003145] },
+      "properties": {
+        "id": "atm-024",
+        "bank": "Banco Azul",
+        "name": "Banco Azul",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1505556, 13.6980061] },
+      "properties": {
+        "id": "atm-025",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán Soyapango",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1504647, 13.6979784] },
+      "properties": {
+        "id": "atm-026",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola Soyapango",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1504893, 13.6980623] },
+      "properties": {
+        "id": "atm-027",
+        "bank": "Banco Promérica",
+        "name": "Banco Promérica Soyapango",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1515631, 13.6987609] },
+      "properties": {
+        "id": "atm-028",
+        "bank": "Banco Atlántida",
+        "name": "Banco Atlántida",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.1516203, 13.6992248] },
+      "properties": {
+        "id": "atm-029",
+        "bank": "Banco Industrial",
+        "name": "Banco Industrial",
+        "address": "Soyapango, San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2795170, 13.6569267] },
+      "properties": {
+        "id": "atm-030",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán",
+        "address": "La Libertad",
+        "department": "La Libertad",
+        "type": ["withdrawal", "deposit", "crypto"],
+        "network": "Bitcoin",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "Acepta Bitcoin Lightning y on-chain",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-88.1658626, 13.4618735] },
+      "properties": {
+        "id": "atm-031",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán San Miguel",
+        "address": "San Miguel",
+        "department": "San Miguel",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.7253925, 13.7124483] },
+      "properties": {
+        "id": "atm-032",
+        "bank": "Banco Cuscatlán",
+        "name": "Banco Cuscatlán Sonsonate",
+        "address": "Sonsonate",
+        "department": "Sonsonate",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.5629546, 13.9855841] },
+      "properties": {
+        "id": "atm-033",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola Santa Ana",
+        "address": "Santa Ana",
+        "department": "Santa Ana",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-88.8531092, 13.8405240] },
+      "properties": {
+        "id": "atm-034",
+        "bank": "Bancoagrícola",
+        "name": "Bancoagrícola Ilobasco",
+        "address": "3a Avenida Sur, Ilobasco",
+        "department": "Cabañas",
+        "type": ["withdrawal", "deposit"],
+        "network": "",
+        "schedule": "L-V 8:00-16:00 | S 8:00-12:00",
+        "accessible": true,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.2035715, 13.7176194] },
+      "properties": {
+        "id": "atm-035",
+        "bank": "Bancoagrícola",
+        "name": "ATM Bancoagrícola",
+        "address": "San Salvador",
+        "department": "San Salvador",
+        "type": ["withdrawal"],
+        "network": "",
+        "schedule": "",
+        "accessible": false,
+        "active": true,
+        "notes": "",
+        "added_by": "osm-import",
+        "added_at": "2026-04-14",
+        "verified_at": ""
+      }
+    }
+  ]
+}
