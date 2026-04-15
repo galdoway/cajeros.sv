@@ -9,7 +9,8 @@ export function useATMData() {
   const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
-    fetch("/data/atms.geojson")
+    const base = window.location.pathname.replace(/\/$/, "")
+    fetch(`${base}/data/atms.geojson`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json()
