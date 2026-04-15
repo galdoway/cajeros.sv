@@ -1,0 +1,46 @@
+name: Reportar problema / Report Problem
+description: Reportar un cajero cerrado, con info incorrecta, o que ya no existe
+title: "[REPORTE] "
+labels: ["reporte"]
+body:
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Tipo de problema
+      options:
+        - Cajero cerrado permanentemente
+        - Cajero cerrado temporalmente
+        - Ubicacion incorrecta (esta en otro lugar)
+        - Banco incorrecto
+        - Horario incorrecto
+        - Cajero duplicado en el mapa
+        - Otro
+    validations:
+      required: true
+
+  - type: input
+    id: atm
+    attributes:
+      label: Cajero afectado
+      description: Nombre o ID del cajero (aparece en el detalle del cajero en la app)
+      placeholder: "Bancoagricola Metrocentro (atm-0123)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripcion del problema
+      description: Describe que esta mal y cual es la informacion correcta
+      placeholder: "El cajero fue removido del centro comercial. Ya no existe desde enero 2026."
+    validations:
+      required: true
+
+  - type: input
+    id: correct_location
+    attributes:
+      label: Ubicacion correcta (si aplica)
+      description: Si el cajero se movio, pega un link de Google Maps con la ubicacion correcta
+      placeholder: https://maps.google.com/...
+    validations:
+      required: false

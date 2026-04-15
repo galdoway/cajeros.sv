@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentacion
+    url: https://github.com/your-org/cajeros.com.sv/tree/main/web/docs
+    about: Lee la documentacion antes de abrir un issue

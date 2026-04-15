@@ -1,0 +1,99 @@
+name: Agregar cajero / Add ATM
+description: Agregar un cajero que no aparece en el mapa
+title: "[ATM] "
+labels: ["atm-nuevo"]
+body:
+  - type: dropdown
+    id: bank
+    attributes:
+      label: Banco
+      options:
+        - Bancoagricola
+        - BAC Credomatic
+        - Banco Cuscatlan
+        - Davivienda
+        - Banco Azul
+        - Banco Promerica
+        - Banco Atlantida
+        - Banco Hipotecario
+        - Banco Industrial
+        - Chivo
+        - Athena Bitcoin
+        - Otro
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Nombre o referencia
+      description: Nombre del cajero o referencia del lugar (ej. "Metrocentro", "Plaza Mundo")
+      placeholder: Metrocentro San Salvador
+    validations:
+      required: true
+
+  - type: textarea
+    id: address
+    attributes:
+      label: Direccion
+      description: Direccion o como llegar
+      placeholder: Centro Comercial Metrocentro, nivel 1, frente a Pollo Campero
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Link de Google Maps
+      description: Abri Google Maps, busca el lugar, y pega el link aqui. Esto nos da las coordenadas exactas.
+      placeholder: https://maps.google.com/...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: department
+    attributes:
+      label: Departamento
+      options:
+        - San Salvador
+        - La Libertad
+        - Santa Ana
+        - San Miguel
+        - Sonsonate
+        - Usulutan
+        - La Paz
+        - Ahuachapan
+        - La Union
+        - Cuscatlan
+        - Chalatenango
+        - San Vicente
+        - Morazan
+        - Cabanas
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: services
+    attributes:
+      label: Servicios disponibles
+      options:
+        - label: Retiro de efectivo
+        - label: Deposito
+        - label: Bitcoin / criptomonedas
+
+  - type: input
+    id: schedule
+    attributes:
+      label: Horario
+      description: Si lo sabes, indica el horario de acceso
+      placeholder: "24h / L-V 8:00-16:00 / dentro de centro comercial"
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notas adicionales
+      description: Cualquier info util (dentro de gasolinera, necesita acceso especial, etc.)
+    validations:
+      required: false
