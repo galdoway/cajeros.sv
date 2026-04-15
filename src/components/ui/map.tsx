@@ -1125,7 +1125,6 @@ function MapRoute({
     }
   }, [isLoaded, map, layerId, color, width, opacity, dashArray]);
 
-  // Handle click and hover events
   useEffect(() => {
     if (!isLoaded || !map || !interactive) return;
 
@@ -1176,8 +1175,10 @@ type MapClusterLayerProps<
   clusterColors?: [string, string, string];
   /** Point count thresholds for color/size steps: [medium, large] (default: [100, 750]) */
   clusterThresholds?: [number, number];
-  /** Color for unclustered individual points (default: "#3b82f6") */
-  pointColor?: string;
+  /** Color for unclustered individual points. Accepts a CSS color string or a MapLibre expression (default: "#3b82f6") */
+  pointColor?: string | MapLibreGL.ExpressionSpecification;
+  /** Radius for unclustered individual points (default: 5) */
+  pointRadius?: number;
   /** Callback when an unclustered point is clicked */
   onPointClick?: (
     feature: GeoJSON.Feature<GeoJSON.Point, P>,
@@ -1200,6 +1201,7 @@ function MapClusterLayer<
   clusterColors = ["#22c55e", "#eab308", "#ef4444"],
   clusterThresholds = [100, 750],
   pointColor = "#3b82f6",
+  pointRadius = 5,
   onPointClick,
   onClusterClick,
 }: MapClusterLayerProps<P>) {
@@ -1214,6 +1216,7 @@ function MapClusterLayer<
     clusterColors,
     clusterThresholds,
     pointColor,
+    pointRadius,
   });
 
   // Add source and layers on mount
@@ -1283,8 +1286,8 @@ function MapClusterLayer<
       source: sourceId,
       filter: ["!", ["has", "point_count"]],
       paint: {
-        "circle-color": pointColor,
-        "circle-radius": 5,
+        "circle-color": pointColor as string,
+        "circle-radius": pointRadius,
         "circle-stroke-width": 2,
         "circle-stroke-color": "#fff",
       },
@@ -1305,7 +1308,6 @@ function MapClusterLayer<
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isLoaded, map, sourceId]);
 
-  // Update source data when data prop changes (only for non-URL data)
   useEffect(() => {
     if (!isLoaded || !map || typeof data === "string") return;
 
@@ -1315,7 +1317,6 @@ function MapClusterLayer<
     }
   }, [isLoaded, map, data, sourceId]);
 
-  // Update layer styles when props change
   useEffect(() => {
     if (!isLoaded || !map) return;
 
@@ -1324,7 +1325,6 @@ function MapClusterLayer<
       prev.clusterColors !== clusterColors ||
       prev.clusterThresholds !== clusterThresholds;
 
-    // Update cluster layer colors and sizes
     if (map.getLayer(clusterLayerId) && colorsChanged) {
       map.setPaintProperty(clusterLayerId, "circle-color", [
         "step",
@@ -1348,10 +1348,14 @@ function MapClusterLayer<
 
     // Update unclustered point layer color
     if (map.getLayer(unclusteredLayerId) && prev.pointColor !== pointColor) {
-      map.setPaintProperty(unclusteredLayerId, "circle-color", pointColor);
+      map.setPaintProperty(unclusteredLayerId, "circle-color", pointColor as string);
     }
 
-    stylePropsRef.current = { clusterColors, clusterThresholds, pointColor };
+    if (map.getLayer(unclusteredLayerId) && prev.pointRadius !== pointRadius) {
+      map.setPaintProperty(unclusteredLayerId, "circle-radius", pointRadius);
+    }
+
+    stylePropsRef.current = { clusterColors, clusterThresholds, pointColor, pointRadius };
   }, [
     isLoaded,
     map,
@@ -1360,9 +1364,9 @@ function MapClusterLayer<
     clusterColors,
     clusterThresholds,
     pointColor,
+    pointRadius,
   ]);
 
-  // Handle click events
   useEffect(() => {
     if (!isLoaded || !map) return;
 

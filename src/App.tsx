@@ -4,14 +4,14 @@ import type { MapRef } from "@/components/ui/map"
 import { SearchBar } from "@/components/search-bar"
 import { BankFilters } from "@/components/bank-filters"
 import { ATMDrawer } from "@/components/atm-drawer"
-import { ATMMarkerItem } from "@/components/atm-marker"
+import { ATMMapLayer } from "@/components/atm-map-layer"
 import { UserMarker } from "@/components/user-marker"
 import { ATMList } from "@/components/atm-list"
 import { LocationBanner } from "@/components/location-banner"
 import { useATMData, useFilteredATMs } from "@/hooks/use-atm-data"
 import { useGeolocation } from "@/hooks/use-geolocation"
 import type { ATMFeature } from "@/lib/types"
-import { haversine } from "@/lib/geo"
+
 import { Badge } from "@/components/ui/badge"
 import { Crosshair, MapPin } from "lucide-react"
 import type { ATMWithDistance } from "@/hooks/use-atm-data"
@@ -78,33 +78,8 @@ export default function App() {
   const handleBankSelect = useCallback(
     (banks: Set<string>) => {
       setSelectedBanks(banks)
-
-      if (banks.size !== 1) return
-
-      // Compute filtered items inline to avoid stale closure
-      const bankName = [...banks][0]
-      const matching = (data?.features ?? [])
-        .filter((f) => f.properties.bank === bankName)
-        .map((f) => {
-          const [lng, lat] = f.geometry.coordinates
-          const dist = userPosition
-            ? haversine(userPosition.latitude, userPosition.longitude, lat, lng)
-            : null
-          return { feature: f, distance: dist }
-        })
-        .sort((a, b) => {
-          if (a.distance !== null && b.distance !== null) return a.distance - b.distance
-          return a.feature.properties.name.localeCompare(b.feature.properties.name)
-        })
-
-      if (matching.length === 0) return
-
-      const nearest = matching[0].feature
-      const [lng, lat] = nearest.geometry.coordinates
-      mapRef.current?.flyTo({ center: [lng, lat], zoom: 14, duration: 1000 })
-      setSelectedATM(nearest)
     },
-    [data, userPosition],
+    [],
   )
 
   const featureCount = filteredItems.length
@@ -148,14 +123,11 @@ export default function App() {
           loading={loading}
           className="h-full w-full"
         >
-          {filteredFeatures.map((feature) => (
-            <ATMMarkerItem
-              key={feature.properties.id}
-              feature={feature}
-              selected={selectedATM?.properties.id === feature.properties.id}
-              onSelect={handleSelectATM}
-            />
-          ))}
+          <ATMMapLayer
+            features={filteredFeatures}
+            selectedATM={selectedATM}
+            onSelect={handleSelectATM}
+          />
 
           {userPosition ? (
             <UserMarker
